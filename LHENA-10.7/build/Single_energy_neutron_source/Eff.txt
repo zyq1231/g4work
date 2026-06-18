@@ -1,0 +1,16 @@
+0.2 MeV totalratio 0.33622 interratio 0.21917 outerratio 0.11705  nentries  21917
+0.4 MeV totalratio 0.33495 interratio 0.20445 outerratio 0.1305  nentries  20445
+0.6 MeV totalratio 0.33336 interratio 0.19303 outerratio 0.14033  nentries  19303
+0.8 MeV totalratio 0.33367 interratio 0.18218 outerratio 0.15149  nentries  18218
+1.0 MeV totalratio 0.33136 interratio 0.17227 outerratio 0.15909  nentries  17227
+1.2 MeV totalratio 0.33547 interratio 0.16675 outerratio 0.16872  nentries  16675
+1.4 MeV totalratio 0.3348 interratio 0.16027 outerratio 0.17453  nentries  16027
+1.6 MeV totalratio 0.33373 interratio 0.15367 outerratio 0.18006  nentries  15367
+1.8 MeV totalratio 0.33262 interratio 0.14811 outerratio 0.18451  nentries  14811
+2.0 MeV totalratio 0.33146 interratio 0.14215 outerratio 0.18931  nentries  14215
+2.5 MeV totalratio 0.32862 interratio 0.13322 outerratio 0.1954  nentries  13322
+3.0 MeV totalratio 0.32371 interratio 0.1236 outerratio 0.20011  nentries  12360
+3.5 MeV totalratio 0.32221 interratio 0.12427 outerratio 0.19794  nentries  12427
+4.0 MeV totalratio 0.32131 interratio 0.11709 outerratio 0.20422  nentries  11709
+4.5 MeV totalratio 0.30777 interratio 0.10408 outerratio 0.20369  nentries  10408
+5.0 MeV totalratio 0.30015 interratio 0.09807 outerratio 0.20208  nentries  9807

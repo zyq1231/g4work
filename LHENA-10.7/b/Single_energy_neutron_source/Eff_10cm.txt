@@ -1,0 +1,8 @@
+0.12 MeV totalratio 10.2873 interratio 7.9138 outerratio 2.3735
+0.265 MeV totalratio 10.0606 interratio 7.3129 outerratio 2.7477
+0.41 MeV totalratio 9.8626 interratio 6.7438 outerratio 3.1188
+0.55 MeV totalratio 9.8232 interratio 6.399 outerratio 3.4242
+0.695 MeV totalratio 9.7195 interratio 6.0649 outerratio 3.6546
+1.0 MeV totalratio 9.5478 interratio 5.4417 outerratio 4.1061
+1.5 MeV totalratio 9.325 interratio 4.661 outerratio 4.664
+2.0 MeV totalratio 9.06 interratio 4.109 outerratio 4.951

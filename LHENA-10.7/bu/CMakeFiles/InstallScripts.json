@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/qiang/G4Work/LHENA-10.7/bu/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,10 @@
+
+/run/initialize
+#
+
+
+
+/gun/particle neutron
+/gun/energy 5.0 MeV
+/run/beamOn 100000
+
